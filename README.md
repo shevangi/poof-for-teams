@@ -17,7 +17,7 @@ Everything runs locally. No video, audio or images are sent anywhere.
 3. Click the extension icon -> **Start gesture detection** and allow camera access.
 4. Open Teams in the browser, join a meeting with your camera ON (reload the Teams tab once after installing).
 5. Click **Take empty-room photo**, step out of frame for 5 seconds, step back in.
-6. Hold an open palm up for ~1 second.
+6. Hold a snap gesture up for ~1 second.
 
 ## Limitations
 - Teams in the browser only (not the desktop app).
