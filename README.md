@@ -1,5 +1,6 @@
 
 # 💨 Poof: Vanish on Video Calls
+"(GitHub repo: poof-for-teams)"
 
 Vanish from your Microsoft Teams (web) video with a snap of your fingers, in a puff of smoke.
 
