@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Poof: Vanish on Video Calls",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Vanish from video calls with a snap of your fingers. Swaps you for a photo of your empty room, in a puff of smoke.",
   "permissions": ["offscreen", "storage"],
   "host_permissions": [
@@ -10,7 +10,7 @@
     "https://teams.cloud.microsoft/*"
   ],
   "background": { "service_worker": "background.js" },
-  "action": { "default_popup": "popup.html", "default_title": "Poof for Teams" },
+  "action": { "default_popup": "popup.html", "default_title": "Poof: Vanish on Video Calls" },
   "content_scripts": [
     {
       "matches": ["https://teams.microsoft.com/*", "https://teams.live.com/*", "https://teams.cloud.microsoft/*"],

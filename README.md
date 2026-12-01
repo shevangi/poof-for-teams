@@ -1,5 +1,5 @@
 
-# 💨 Poof for Teams
+# 💨 Poof: Vanish on Video Calls
 
 Vanish from your Microsoft Teams (web) video with a snap of your fingers, in a puff of smoke.
 

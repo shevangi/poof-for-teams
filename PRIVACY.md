@@ -1,8 +1,8 @@
-# Privacy Policy for Poof for Teams
+# Privacy Policy for Poof: Vanish on Video Calls
 
 _Last updated: December 1, 2026_
 
-Poof for Teams is an open-source browser extension that lets you hide yourself in Microsoft Teams (web) video calls with a hand gesture, by replacing your video with a saved photo of your room.
+Poof is an open-source browser extension that lets you hide yourself in Microsoft Teams (web) video calls with a hand gesture, by replacing your video with a saved photo of your room.
 
 **Short version: everything happens on your computer. The extension collects no personal data and sends nothing to any server.**
 
