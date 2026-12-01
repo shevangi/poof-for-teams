@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Poof for Teams",
+  "name": "Poof: Vanish on Video Calls",
   "version": "0.1.0",
   "description": "Vanish from your Teams webcam (web) with a hand gesture, in a puff of smoke. Processed locally.",
   "permissions": ["offscreen", "storage"],
